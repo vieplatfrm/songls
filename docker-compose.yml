@@ -1,0 +1,5 @@
+services:
+  songls:
+    build: .
+    volumes:
+      - ${OUTPUT_DIR:-./downloads}:/downloads
